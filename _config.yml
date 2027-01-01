@@ -1,0 +1,13 @@
+title: فهم
+description: فهم — خميس بلتاجي. بورتفوليو ومكتبة مصادر.
+collections:
+  sources:
+    output: true
+    permalink: /sources/:name/
+defaults:
+  - scope:
+      path: ""
+      type: sources
+    values:
+      layout: video
+markdown: kramdown

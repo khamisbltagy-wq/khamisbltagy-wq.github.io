@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>خميس أيمن بلتاجي — صناعة محتوى بالذكاء الاصطناعي</title>
-<meta name="description" content="خميس أيمن بلتاجي: صناعة فيديوهات عربية كاملة بالذكاء الاصطناعي — سكريبت، تعليق صوتي، صور، ومونتاج. صاحب قنوات فهم وحبر الليل وجميزة وحنكش.">
+<title>فهم — خميس بلتاجي</title>
+<meta name="description" content="فهم — الموقع الشخصي لخميس بلتاجي: صناعة فيديوهات عربية كاملة بالذكاء الاصطناعي — سكريبت، تعليق صوتي، صور، ومونتاج — وصاحب قنوات فهم وحبر الليل وجميزة وحنكش.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="خميس أيمن بلتاجي — صناعة محتوى بالذكاء الاصطناعي">
-<meta property="og:description" content="ثلاث قنوات يوتيوب عربية، وشغل كامل من الفكرة لحد النشر.">
+<meta property="og:title" content="فهم — خميس بلتاجي">
+<meta property="og:description" content="فهم — خميس بلتاجي: ثلاث قنوات يوتيوب عربية، وشغل كامل من الفكرة لحد النشر.">
 <meta property="og:image" content="https://i.ytimg.com/vi/44xSlQ-OLk0/maxresdefault.jpg">
 <meta name="theme-color" content="#0b0d0c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,8 +38,11 @@
   /* header */
   header{position:sticky; top:0; z-index:20; backdrop-filter:blur(10px); background:rgba(11,13,12,.82); border-bottom:1px solid var(--line)}
   .bar{display:flex; align-items:center; gap:16px; height:62px}
-  .brand{font-weight:600; font-size:15px; letter-spacing:.2px}
-  .brand span{color:var(--gold)}
+  .brand{display:flex; align-items:center; gap:10px}
+  .mark{width:34px; height:34px; border-radius:10px; display:grid; place-items:center; background:var(--gold-soft); border:1px solid rgba(217,169,74,.35); color:var(--gold); font-weight:700; font-size:17px}
+  .brandtext{display:flex; flex-direction:column; line-height:1.2}
+  .brandtext b{font-size:15px; font-weight:700}
+  .brandtext i{font-size:11px; color:var(--muted); font-style:normal}
   nav{margin-inline-start:auto; display:flex; gap:22px; align-items:center}
   nav a{font-size:14px; color:var(--muted); transition:color .2s}
   nav a:hover{color:var(--text)}
@@ -130,21 +133,32 @@
   footer{border-top:1px solid var(--line); padding:26px 0; font-size:13px; color:#7f7a70}
   .fwrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap}
 
+  .srcstrip{display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:26px; padding:18px 22px; border:1px solid var(--line); border-radius:var(--r); background:var(--panel); transition:border-color .2s,transform .2s}
+  .srcstrip:hover{border-color:rgba(217,169,74,.45); transform:translateY(-2px)}
+  .srcstrip b{font-size:15px; font-weight:600}
+  .srcstrip span.small{display:block; font-size:13px; color:var(--muted); margin-top:2px}
+  .srcstrip .arrow{color:var(--gold); font-size:20px}
   .reveal{opacity:0; transform:translateY(14px); transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1; transform:none}
   @media (prefers-reduced-motion:reduce){ .reveal{opacity:1; transform:none; transition:none} html{scroll-behavior:auto} }
   html[dir="ltr"] body{letter-spacing:0}
+  .latin{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif; letter-spacing:.3px}
+  footer .latin{color:#8a8479}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap bar">
-    <div class="brand">خميس <span>بلتاجي</span></div>
+    <a class="brand" href="#top" aria-label="فهم">
+      <span class="mark" aria-hidden="true">ف</span>
+      <span class="brandtext"><b data-ar="فهم" data-en="Fahm">فهم</b><i data-ar="خميس بلتاجي" data-en="Khamis Beltagy">خميس بلتاجي</i></span>
+    </a>
     <nav>
       <a class="navlink" href="#work" data-ar="الشغل" data-en="Work">الشغل</a>
       <a class="navlink" href="#process" data-ar="طريقة الشغل" data-en="Process">طريقة الشغل</a>
       <a class="navlink" href="#code" data-ar="البرمجة" data-en="Code">البرمجة</a>
+      <a class="navlink" href="/sources/" data-ar="المصادر" data-en="Sources">المصادر</a>
       <a class="navlink" href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
       <button class="lang" id="langBtn" type="button" aria-label="تبديل اللغة">EN</button>
     </nav>
@@ -155,7 +169,7 @@
   <div class="hero">
     <div class="wrap">
       <div class="eyebrow"><span class="dot"></span><span data-ar="متاح للعمل" data-en="Open to work">متاح للعمل</span></div>
-      <h1 data-ar="خميس أيمن بلتاجي" data-en="Khamis Ayman Beltagy">خميس أيمن بلتاجي</h1>
+      <h1 data-ar="خميس بلتاجي" data-en="Khamis Beltagy">خميس بلتاجي</h1>
       <p class="lead" data-ar="بصنع فيديوهات عربية كاملة بالذكاء الاصطناعي — من السكريبت والتعليق الصوتي لحد الصور والمونتاج. وطالب في كلية الحاسبات ونظم المعلومات." data-en="I make complete Arabic videos with AI — script, voice-over, visuals and editing. Computer and Information Sciences student.">بصنع فيديوهات عربية كاملة بالذكاء الاصطناعي — من السكريبت والتعليق الصوتي لحد الصور والمونتاج. وطالب في كلية الحاسبات ونظم المعلومات.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#contact" data-ar="تواصل معايا" data-en="Contact me">تواصل معايا</a>
@@ -258,6 +272,14 @@
           <div class="v-body"><div class="v-meta"><span class="ch-name" data-ar="فهم" data-en="Fahm">فهم</span><span>·</span><span data-ar="شورت" data-en="Short">شورت</span></div><h3 data-ar="مكالمة واحدة تفضّي حسابك" data-en="One call empties your account">مكالمة واحدة تفضّي حسابك</h3></div>
         </a>
       </div>
+
+      <a class="srcstrip reveal" href="/sources/">
+        <span>
+          <b data-ar="مكتبة المصادر" data-en="Source library">مكتبة المصادر</b>
+          <span class="small" data-ar="لكل فيديو صفحة فيها مصادره: الاسم واللينك وتاريخ القراءة." data-en="Every video has a page with its sources: name, link and the date it was read.">لكل فيديو صفحة فيها مصادره: الاسم واللينك وتاريخ القراءة.</span>
+        </span>
+        <span class="arrow">↗</span>
+      </a>
     </div>
   </section>
 
@@ -285,8 +307,8 @@
         </div>
         <div class="card reveal">
           <h3 data-ar="التداول" data-en="Trading">التداول</h3>
-          <p data-ar="هنا هيتحط ملخص تجربتي في التداول: الأدوات اللي بستخدمها، الفترة، والنتائج." data-en="A summary of my trading experience goes here: the tools I use, the period, and the results.">هنا هيتحط ملخص تجربتي في التداول: الأدوات اللي بستخدمها، الفترة، والنتائج.</p>
-          <div class="slot" data-ar="تفاصيل التداول — قيد الإضافة" data-en="Trading details — coming soon">تفاصيل التداول — قيد الإضافة</div>
+          <p data-ar="بتداول فوركس وأسهم وذهب. وهنا هيتحط مشروع تحليل واختبار استراتيجية على بيانات تاريخية حقيقية للأسواق التلاتة — بالمصدر والفترة والنتيجة." data-en="I trade forex, stocks and gold. A backtest project on real historical data for the three markets goes here — with its source, period and result.">بتداول فوركس وأسهم وذهب. وهنا هيتحط مشروع تحليل واختبار استراتيجية على بيانات تاريخية حقيقية للأسواق التلاتة — بالمصدر والفترة والنتيجة.</p>
+          <div class="slot" data-ar="لوحة التحليل واختبار الاستراتيجية — قيد الإضافة" data-en="Analysis and backtest dashboard — coming soon">لوحة التحليل واختبار الاستراتيجية — قيد الإضافة</div>
         </div>
       </div>
     </div>
@@ -309,8 +331,8 @@
 
 <footer>
   <div class="wrap fwrap">
-    <span data-ar="© ٢٠٢٧ خميس أيمن بلتاجي" data-en="© 2027 Khamis Ayman Beltagy">© ٢٠٢٧ خميس أيمن بلتاجي</span>
-    <span data-ar="صفحة واحدة، بدون مكتبات" data-en="One page, no libraries">صفحة واحدة، بدون مكتبات</span>
+    <span data-ar="© ٢٠٢٧ فهم — خميس بلتاجي" data-en="© 2027 Fahm — Khamis Beltagy">© ٢٠٢٧ فهم — خميس بلتاجي</span>
+    <span class="latin">Khamis Beltagy</span>
   </div>
 </footer>
 
@@ -319,8 +341,8 @@
   var btn = document.getElementById('langBtn');
   var lang = 'ar';
   var titles = {
-    ar: 'خميس أيمن بلتاجي — صناعة محتوى بالذكاء الاصطناعي',
-    en: 'Khamis Ayman Beltagy — AI Content Creator'
+    ar: 'فهم — خميس بلتاجي',
+    en: 'Fahm — Khamis Beltagy'
   };
   btn.addEventListener('click', function(){
     lang = (lang === 'ar') ? 'en' : 'ar';

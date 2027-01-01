@@ -1,0 +1,90 @@
+---
+permalink: /sources/
+---
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23d9a94a' font-family='serif'%3E%D9%81%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--bg:#0b0d0c;--panel:#121615;--panel2:#171c1a;--line:rgba(243,237,224,.10);--text:#f3ede0;--muted:#a6a094;--gold:#d9a94a;--gold-soft:rgba(217,169,74,.12);--r:16px;--max:900px}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:20;background:rgba(11,13,12,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:12px;height:62px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--gold-soft);border:1px solid rgba(217,169,74,.35);color:var(--gold);font-weight:700;font-size:17px}
+  .brandtext{display:flex;flex-direction:column;line-height:1.2}
+  .brandtext b{font-size:15px}
+  .brandtext i{font-size:11px;color:var(--muted);font-style:normal}
+  .nav{margin-inline-start:auto;display:flex;gap:18px;font-size:14px;color:var(--muted)}
+  .nav a:hover{color:var(--gold)}
+  main{padding:44px 0 64px}
+  h1{font-size:clamp(22px,4vw,32px);line-height:1.35;margin:0 0 10px}
+  h2{font-size:19px;margin:38px 0 14px}
+  .eyebrow{display:inline-block;font-size:12px;color:var(--gold);background:var(--gold-soft);border:1px solid rgba(217,169,74,.25);padding:3px 10px;border-radius:999px;margin-bottom:14px}
+  .meta{color:var(--muted);font-size:14px;margin-bottom:20px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;background:var(--gold);color:#161207;font-weight:600;font-size:14px}
+  .btn:hover{background:#e5b657}
+  .note{margin-top:18px;border:1px dashed rgba(217,169,74,.35);border-radius:12px;padding:14px 16px;font-size:13.5px;color:var(--muted);background:rgba(217,169,74,.03)}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  th,td{padding:13px 16px;text-align:start;font-size:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--panel2);font-weight:600;font-size:13px;color:#ded8ca}
+  tr:last-child td{border-bottom:0}
+  td a{color:var(--gold);word-break:break-all;font-size:13px}
+  .empty{color:var(--muted);font-size:14px}
+  footer{border-top:1px solid var(--line);padding:24px 0;color:#7f7a70;font-size:13px}
+  .fwrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  @media (max-width:640px){
+    thead{display:none}
+    table,tbody,tr,td{display:block;width:100%}
+    table{border:0;background:transparent}
+    tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:6px 4px}
+    td{border-bottom:0;padding:8px 14px}
+    td:before{content:attr(data-label);display:block;font-size:11px;color:var(--muted);margin-bottom:2px}
+  }
+
+  .row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-bottom:10px;transition:border-color .2s,transform .2s}
+  .row:hover{border-color:rgba(217,169,74,.45);transform:translateY(-2px)}
+  .row .t{font-size:15px;font-weight:600}
+  .row .c{display:block;font-size:12px;color:var(--gold);margin-top:3px}
+  .row .d{font-size:12.5px;color:var(--muted);white-space:nowrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true">ف</span><span class="brandtext"><b>فهم</b><i>خميس بلتاجي</i></span></a>
+    <nav class="nav"><a href="/">الرئيسية</a><a href="/sources/">المصادر</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>مكتبة المصادر</h1>
+    <p class="meta">كل فيديو وليه صفحة فيها مصادره. الأحدث الأول.</p>
+    {% assign items = site.sources | sort: 'date' | reverse %}
+    {% for v in items %}
+      <a class="row" href="{{ v.url | relative_url }}">
+        <span><span class="t">{{ v.title }}</span><span class="c">{{ v.channel }}</span></span>
+        <span class="d">{{ v.date | date: "%Y-%m-%d" }}</span>
+      </a>
+    {% else %}
+      <p class="empty">لسه مفيش فيديوهات.</p>
+    {% endfor %}
+  </div>
+</main>
+<footer>
+  <div class="wrap fwrap">
+    <span>© ٢٠٢٧ فهم — خميس بلتاجي</span>
+    <span>Khamis Beltagy</span>
+  </div>
+</footer>
+</body>
+</html>
