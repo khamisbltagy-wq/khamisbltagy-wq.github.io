@@ -47,6 +47,8 @@
   .prose{color:#ded8ca;font-size:15px;max-width:70ch}
   .prose a{color:var(--gold);word-break:break-all}
   .prose p{margin:0 0 12px}
+  .kind{display:inline-block;margin-inline-start:6px;font-size:11px;color:#ded8ca;background:rgba(243,237,224,.07);border:1px solid var(--line);padding:1px 7px;border-radius:999px}
+  .rep{display:inline-block;margin-inline-start:6px;font-size:11px;color:var(--gold);background:rgba(217,169,74,.10);border:1px solid rgba(217,169,74,.28);padding:1px 7px;border-radius:999px}
   td a{display:inline-block;margin-bottom:4px}
   .unsourced b{display:block;color:var(--gold);font-weight:600;margin-bottom:6px}
   .unsourced ul{margin:0;padding-inline-start:18px}
@@ -89,6 +91,7 @@
     <h2>الموضوع جاي منين</h2>
     <div class="prose">{{ page.origin | markdownify }}</div>
     {% endif %}
+    {% if page.aside %}<div class="note">{{ page.aside | markdownify }}</div>{% endif %}
 
     <h2>الادعاءات ومصادرها</h2>
     {% if page.sources and page.sources.size > 0 %}
@@ -97,7 +100,7 @@
       <tbody>
       {% for s in page.sources %}
         <tr>
-          <td data-label="الادعاء">{{ s.claim }}</td>
+          <td data-label="الادعاء">{{ s.claim }}{% if s.kind %} <span class="kind">{{ s.kind }}</span>{% endif %}{% if s.report %} <span class="rep">{{ s.report }}</span>{% endif %}</td>
           <td data-label="المصدر">{{ s.source }}{% if s.name and s.name != s.source %}{{ s.name }}{% endif %}</td>
           <td data-label="اللينك">{% if s.urls %}{% for u in s.urls %}<a href="{{ u }}" target="_blank" rel="noopener">{{ u }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}{% elsif s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.url }}</a>{% endif %}</td>
           <td data-label="اتقرأ">{{ s.read }}</td>
