@@ -322,7 +322,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
     <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="fid" href="/about/"><img src="/images/avatar.webp" alt="خميس بلتاجي" width="26" height="26" loading="lazy"><b>خميس بلتاجي</b></a><span data-ar="© ٢٠٢٧ فهم" data-en="© 2027 Fahm">© ٢٠٢٧ فهم</span></div>
     <div class="flinks">
       <a href="/about/" data-ar="عن خميس" data-en="About Khamis">عن خميس</a>
-      <a href="https://www.youtube.com/@hebrelleil" target="_blank" rel="noopener" data-ar="حبر الليل" data-en="Hibr El-Leil">حبر الليل</a>
       <a href="https://www.youtube.com/@bahloush" target="_blank" rel="noopener" data-ar="جميزة وحنكش" data-en="Gameeza wa Hankash">جميزة وحنكش</a>
       <a href="/sources/" data-ar="المصادر" data-en="Sources">المصادر</a>
     </div>
@@ -354,6 +353,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
 .ava{position:fixed;left:16px;right:auto;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:52px;height:52px;border-radius:50%;padding:0;border:1px solid rgba(217,169,74,.45);background:#111514;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.5);transition:transform .18s ease,box-shadow .18s ease}
 .ava img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
 .ava:hover{transform:translateY(-2px)}
+.ava.ava-off{opacity:0;pointer-events:none;transform:translateY(12px)}
+
 .ava:focus-visible{outline:2px solid #d9a94a;outline-offset:3px}
 .ava-card{position:fixed;left:16px;right:auto;bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:61;width:min(296px,calc(100vw - 32px));background:#111514;border:1px solid rgba(243,237,224,.12);border-radius:16px;padding:16px;box-shadow:0 20px 48px rgba(0,0,0,.6);color:#f3ede0;font-size:14px;line-height:1.7;font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
 .ava-card[hidden]{display:none}
@@ -397,6 +398,10 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
   btn.addEventListener('click',function(e){e.stopPropagation(); card.hidden?open():close();});
   document.addEventListener('click',function(e){ if(!card.hidden && !card.contains(e.target) && e.target!==btn) close(); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  var ft=document.querySelector('footer');
+  if(ft && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(en){ var off=en[0].isIntersecting; btn.classList.toggle('ava-off',off); if(off) close(); },{threshold:0}).observe(ft);
+  }
 })();
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
