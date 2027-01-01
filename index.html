@@ -48,7 +48,7 @@
   nav a:hover{color:var(--text)}
   .lang{background:transparent; border:1px solid var(--line); color:var(--text); border-radius:999px; padding:6px 12px; font:inherit; font-size:13px; cursor:pointer; transition:border-color .2s,color .2s}
   .lang:hover{border-color:var(--gold); color:var(--gold)}
-  @media (max-width:720px){ nav .navlink{display:none} }
+  @media (max-width:760px){ nav{gap:14px} nav a{font-size:13px} nav a.hide-sm{display:none} }
 
   /* hero */
   .hero{padding:clamp(48px,9vw,96px) 0 clamp(32px,6vw,56px); position:relative; overflow:hidden}
@@ -156,8 +156,8 @@
     </a>
     <nav>
       <a class="navlink" href="#work" data-ar="الشغل" data-en="Work">الشغل</a>
-      <a class="navlink" href="#process" data-ar="طريقة الشغل" data-en="Process">طريقة الشغل</a>
-      <a class="navlink" href="#code" data-ar="البرمجة" data-en="Code">البرمجة</a>
+      <a class="navlink hide-sm" href="#process" data-ar="طريقة الشغل" data-en="Process">طريقة الشغل</a>
+      <a class="navlink hide-sm" href="#code" data-ar="البرمجة" data-en="Code">البرمجة</a>
       <a class="navlink" href="/sources/" data-ar="المصادر" data-en="Sources">المصادر</a>
       <a class="navlink" href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
       <button class="lang" id="langBtn" type="button" aria-label="تبديل اللغة">EN</button>
