@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} — أعمال فهم</title>
+<meta name="description" content="دراسة حالة: {{ page.title }} — {{ page.tag }}.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23d9a94a' font-family='serif'%3E%D9%81%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b0d0c;--panel:#111514;--text:#f3ede0;--muted:#9d9789;--gold:#d9a94a;--gold-soft:rgba(217,169,74,.12);--line:rgba(243,237,224,.09);
+--fs-1:clamp(32px,5.4vw,48px);--fs-2:clamp(22px,3.2vw,28px);--fs-3:17px;--fs-4:13px;--gap:clamp(56px,8vw,96px);--max:960px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-size:var(--fs-3);line-height:1.85;font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+h1{font-size:var(--fs-1);line-height:1.2;font-weight:700;letter-spacing:-.02em}
+h2{font-size:var(--fs-2);font-weight:700;margin-bottom:14px}
+h3{font-size:var(--fs-3);font-weight:600}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.muted{color:var(--muted)}
+.small{font-size:var(--fs-4);color:var(--muted)}
+header{position:sticky;top:0;z-index:30;background:rgba(11,13,12,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold);font-weight:700;font-size:16px}
+.bt{display:flex;flex-direction:column;line-height:1.25}
+.bt b{font-size:15px}.bt i{font-size:11px;color:var(--muted);font-style:normal}
+nav{margin-inline-start:auto;display:flex;align-items:center;gap:24px;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--text)}
+main{padding:var(--gap) 0}
+.eyebrow{font-size:var(--fs-4);color:var(--gold);margin-bottom:18px}
+.lede{color:#ded8ca;margin-top:20px;max-width:52ch}
+.stats{display:flex;flex-wrap:wrap;gap:14px 44px;margin-top:clamp(32px,5vw,52px);padding-top:26px;border-top:1px solid var(--line)}
+.stats b{display:block;font-size:clamp(20px,2.8vw,26px);font-weight:700}
+.stats span{font-size:var(--fs-4);color:var(--muted)}
+section.block{padding-top:var(--gap)}
+section.block p{color:#ded8ca;max-width:60ch}
+ul.tasks{margin:0;padding:0;list-style:none}
+ul.tasks li{position:relative;padding-inline-start:22px;color:#ded8ca;margin-bottom:10px;max-width:60ch}
+ul.tasks li:before{content:"";position:absolute;inset-inline-start:0;top:.75em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.gallery img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--panel)}
+.gallery .wide{grid-column:1/-1}
+@media (max-width:640px){.gallery{grid-template-columns:1fr}}
+.actions{display:flex;flex-wrap:wrap;gap:22px;margin-top:var(--gap);align-items:center}
+.btn{display:inline-flex;padding:13px 24px;border-radius:11px;background:var(--gold);color:#161207;font-weight:600;font-size:15px}
+.btn:hover{background:#e5b657}
+.back{color:var(--muted);font-size:14px}
+.back:hover{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);color:#6f6a60}
+.fwrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true">ف</span><span class="bt"><b>فهم</b><i>خميس بلتاجي</i></span></a>
+  <nav><a href="/">الرئيسية</a><a href="/#work">أعمال</a><a href="/sources/">المصادر</a></nav>
+</div></header>
+
+<main>
+  <div class="wrap">
+    <p class="eyebrow">{{ page.tag }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ page.summary }}</p>
+
+    <div class="stats">
+      {% for s in page.stats %}<div><b>{{ s.v }}</b><span>{{ s.k }}</span></div>{% endfor %}
+    </div>
+
+    <section class="block">
+      <h2>المشكلة</h2>
+      <p>{{ page.problem }}</p>
+    </section>
+
+    <section class="block">
+      <h2>اللي اتعمل</h2>
+      <ul class="tasks">{% for t in page.tasks %}<li>{{ t }}</li>{% endfor %}</ul>
+    </section>
+
+    <section class="block">
+      <h2>النتيجة</h2>
+      <p>{{ page.result }}</p>
+      {% if page.gallery %}
+      <div class="gallery">
+        {% for g in page.gallery %}<img src="{{ g.src }}" alt="{{ g.alt }}" width="960" height="540" loading="lazy">{% endfor %}
+      </div>
+      {% endif %}
+    </section>
+
+    <div class="actions">
+      <a class="btn" href="{{ page.youtube }}" target="_blank" rel="noopener">القناة على يوتيوب ↗</a>
+      <a class="back" href="/#work">رجوع للأعمال</a>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap fwrap"><span>© ٢٠٢٧ فهم — خميس بلتاجي</span><span>Khamis Beltagy</span></div></footer>
+</body>
+</html>

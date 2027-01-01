@@ -4,10 +4,18 @@ collections:
   sources:
     output: true
     permalink: /sources/:name/
+  work:
+    output: true
+    permalink: /work/:name/
 defaults:
   - scope:
       path: ""
       type: sources
     values:
       layout: video
+  - scope:
+      path: ""
+      type: work
+    values:
+      layout: case
 markdown: kramdown
