@@ -31,7 +31,7 @@ h3{font-size:var(--fs-3);font-weight:600;line-height:1.5}
 header{position:sticky;top:0;z-index:30;background:rgba(11,13,12,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:14px;height:66px}
 .brand{display:flex;align-items:center;gap:10px}
-.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold);font-weight:700;font-size:16px}
+.mark{width:32px;height:32px;border-radius:50%;display:block;object-fit:contain;flex:0 0 auto}
 .bt{display:flex;flex-direction:column;line-height:1.25}
 .bt b{font-size:15px}.bt i{font-size:11px;color:var(--muted);font-style:normal}
 nav{margin-inline-start:auto;display:flex;align-items:center;gap:26px;font-size:14px;color:var(--muted)}
@@ -88,7 +88,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
 <body id="top">
 <header>
   <div class="wrap bar">
-    <a class="brand" href="/" aria-label="فهم"><span class="mark" aria-hidden="true">ف</span><span class="bt"><b data-ar="فهم" data-en="Fahm">فهم</b><i data-ar="كل حاجة ليها سبب" data-en="Everything has a reason">كل حاجة ليها سبب</i></span></a>
+    <a class="brand" href="/" aria-label="فهم"><img class="mark" src="/images/logo.webp" alt="" width="32" height="32"><span class="bt"><b data-ar="فهم" data-en="Fahm">فهم</b><i data-ar="كل حاجة ليها سبب" data-en="Everything has a reason">كل حاجة ليها سبب</i></span></a>
     <nav>
       <a href="#videos" data-ar="الفيديوهات" data-en="Videos">الفيديوهات</a>
       <a href="/sources/" data-ar="المصادر" data-en="Sources">المصادر</a>
