@@ -60,7 +60,7 @@
   <div class="wrap">
     <span class="eyebrow">{{ page.channel }}</span>
     <h1>{{ page.title }}</h1>
-    <div class="meta">تاريخ النشر: {{ page.date | date: "%Y-%m-%d" }}{% if page.duration %} · {{ page.duration }}{% endif %}</div>
+    <div class="meta">تاريخ النشر: <span dir="ltr">{{ page.date | date: "%Y-%m-%d" }}</span>{% if page.duration %} · {{ page.duration }}{% endif %}</div>
     <a class="btn" href="{{ page.youtube }}" target="_blank" rel="noopener">شوف الفيديو على يوتيوب ↗</a>
     {% if page.note %}<p class="note">{{ page.note }}</p>{% endif %}
 
@@ -73,7 +73,7 @@
         <tr>
           <td data-label="المصدر">{{ s.name }}</td>
           <td data-label="اللينك"><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.url }}</a></td>
-          <td data-label="تاريخ القراءة">{{ s.read | date: "%Y-%m-%d" }}</td>
+          <td data-label="تاريخ القراءة"><span dir="ltr">{{ s.read | date: "%Y-%m-%d" }}</span></td>
         </tr>
       {% endfor %}
       </tbody>

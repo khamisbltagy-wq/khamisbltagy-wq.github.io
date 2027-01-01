@@ -73,7 +73,7 @@ permalink: /sources/
     {% for v in items %}
       <a class="row" href="{{ v.url | relative_url }}">
         <span><span class="t">{{ v.title }}</span><span class="c">{{ v.channel }}</span></span>
-        <span class="d">{{ v.date | date: "%Y-%m-%d" }}</span>
+        <span class="d" dir="ltr">{{ v.date | date: "%Y-%m-%d" }}</span>
       </a>
     {% else %}
       <p class="empty">لسه مفيش فيديوهات.</p>
