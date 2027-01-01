@@ -3,110 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فهم — خميس بلتاجي</title>
-<meta name="description" content="فهم — خميس بلتاجي: صناعة فيديوهات عربية كاملة بالذكاء الاصطناعي، وثلاث قنوات على يوتيوب.">
-<meta property="og:title" content="فهم — خميس بلتاجي">
-<meta property="og:description" content="ثلاث قنوات على يوتيوب، +٣٠ فيديو، وشغل كامل من الفكرة لحد النشر.">
-<meta property="og:image" content="https://khamisbltagy-wq.github.io/images/portrait.webp">
+<title>فهم — شرح عربي للتقنية والعلوم</title>
+<meta name="description" content="فهم: قناة عربية بتشرح التقنية والعلوم بالعربي المبسّط، من قطع الكمبيوتر والموبايل لحد الشبكات والإنترنت.">
+<meta property="og:title" content="فهم — شرح عربي للتقنية والعلوم">
+<meta property="og:description" content="٢٠ فيديو في أسبوع واحد. شرح عربي مبسّط للتقنية والعلوم.">
+<meta property="og:image" content="https://khamisbltagy-wq.github.io/images/fahm1.webp">
 <meta name="theme-color" content="#0b0d0c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d0c'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23d9a94a' font-family='serif'%3E%D9%81%3C/text%3E%3C/svg%3E">
 <style>
-:root{
-  --bg:#0b0d0c; --panel:#111514; --text:#f3ede0; --muted:#9d9789; --gold:#d9a94a; --gold-soft:rgba(217,169,74,.12);
-  --line:rgba(243,237,224,.09);
-  --fs-1:clamp(40px,7vw,66px);
-  --fs-2:clamp(23px,3.4vw,31px);
-  --fs-3:17px;
-  --fs-4:13px;
-  --gap:clamp(72px,11vw,132px);
-  --max:1060px;
-}
+:root{--bg:#0b0d0c;--panel:#111514;--text:#f3ede0;--muted:#9d9789;--gold:#d9a94a;--gold-soft:rgba(217,169,74,.12);--line:rgba(243,237,224,.09);
+--fs-1:clamp(40px,7vw,66px);--fs-2:clamp(23px,3.4vw,31px);--fs-3:17px;--fs-4:13px;--gap:clamp(72px,11vw,132px);--max:1060px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-size:var(--fs-3);line-height:1.8;
-  font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font-size:var(--fs-3);line-height:1.8;font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,p{margin:0}
-h1{font-size:var(--fs-1);line-height:1.15;font-weight:700;letter-spacing:-.02em}
+h1{font-size:var(--fs-1);line-height:1.12;font-weight:700;letter-spacing:-.02em}
 h2{font-size:var(--fs-2);line-height:1.35;font-weight:700}
 h3{font-size:var(--fs-3);font-weight:600;line-height:1.5}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 .muted{color:var(--muted)}
 .small{font-size:var(--fs-4);color:var(--muted)}
-
 header{position:sticky;top:0;z-index:30;background:rgba(11,13,12,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:14px;height:66px}
 .brand{display:flex;align-items:center;gap:10px}
 .mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold);font-weight:700;font-size:16px}
 .bt{display:flex;flex-direction:column;line-height:1.25}
-.bt b{font-size:15px}
-.bt i{font-size:11px;color:var(--muted);font-style:normal}
+.bt b{font-size:15px}.bt i{font-size:11px;color:var(--muted);font-style:normal}
 nav{margin-inline-start:auto;display:flex;align-items:center;gap:26px;font-size:14px;color:var(--muted)}
 nav a:hover{color:var(--text)}
 .lang{background:none;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:6px 13px;font:inherit;font-size:12px;cursor:pointer}
 .lang:hover{border-color:var(--gold);color:var(--gold)}
-@media (max-width:700px){ nav{gap:16px;font-size:13px} nav a.opt{display:none} }
-
-main{display:block}
+@media (max-width:700px){nav{gap:16px;font-size:13px}nav a.opt{display:none}}
 section{padding:var(--gap) 0}
 section.hero{padding-top:clamp(56px,9vw,104px);padding-bottom:clamp(40px,6vw,72px)}
-.eyebrow{font-size:var(--fs-4);color:var(--gold);letter-spacing:.02em;margin-bottom:22px}
+.eyebrow{font-size:var(--fs-4);color:var(--gold);margin-bottom:22px}
 .hero h1{margin-bottom:26px}
-.lead{font-size:clamp(17px,2.2vw,20px);line-height:1.75;color:#ded8ca;max-width:34ch}
+.lead{font-size:clamp(17px,2.2vw,20px);line-height:1.75;color:#ded8ca;max-width:36ch}
 .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:11px;font-size:15px;font-weight:600;transition:background .2s,color .2s}
 .btn-primary{background:var(--gold);color:#161207}
 .btn-primary:hover{background:#e5b657}
-.btn-quiet{color:var(--muted)}
-.btn-quiet:hover{color:var(--text)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
 .facts{margin-top:clamp(48px,7vw,84px);display:flex;flex-wrap:wrap;gap:10px 34px;font-size:var(--fs-4);color:var(--muted)}
-.facts b{color:var(--text);font-weight:600}
-
-.about{display:grid;grid-template-columns:1fr 260px;gap:clamp(32px,6vw,72px);align-items:start}
-.about p{color:#ded8ca;max-width:52ch;margin-top:18px}
-.photo{width:100%;max-width:260px;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;background:var(--panel);filter:saturate(.96)}
-@media (max-width:760px){ .about{grid-template-columns:1fr} .photo{max-width:220px} }
-
 .sec-head{max-width:56ch}
 .sec-head p{color:var(--muted);margin-top:14px;font-size:15px}
-.cases{margin-top:clamp(36px,5vw,56px);display:flex;flex-direction:column;gap:clamp(28px,4vw,44px)}
-.case{display:grid;grid-template-columns:minmax(0,320px) 1fr auto;gap:clamp(20px,3vw,36px);align-items:center}
-.case img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--panel)}
-.case h3{font-size:clamp(19px,2.4vw,23px);font-weight:600}
-.case .tag{color:var(--gold);font-size:var(--fs-4);margin-top:2px}
-.case .res{color:var(--muted);font-size:15px;margin-top:8px}
-.case .arrow{color:var(--muted);font-size:20px;transition:color .2s,transform .2s}
-.case:hover .arrow{color:var(--gold);transform:translate(2px,-2px)}
-@media (max-width:760px){ .case{grid-template-columns:1fr} .case .arrow{display:none} }
-
-.steps{list-style:none;padding:0;margin:clamp(32px,4vw,48px) 0 0;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,44px) clamp(28px,5vw,64px);counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:16px}
-.steps li:before{content:counter(s);color:var(--gold);font-size:var(--fs-4);font-weight:600;padding-top:4px}
-.steps h3{margin-bottom:6px}
-.steps p{color:var(--muted);font-size:15px}
-@media (max-width:640px){ .steps{grid-template-columns:1fr} }
-
-.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,72px)}
-.two p{color:var(--muted);font-size:15px;margin-top:14px}
-@media (max-width:700px){ .two{grid-template-columns:1fr} }
-
+.videos{margin-top:clamp(32px,5vw,52px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,32px)}
+.video img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--panel);transition:opacity .2s}
+.video:hover img{opacity:.85}
+.video h3{margin-top:12px;font-size:15px;font-weight:600}
+.video .k{font-size:12px;color:var(--gold);margin-top:4px}
+@media (max-width:900px){.videos{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.videos{grid-template-columns:1fr}}
 .srcrow{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:26px;border-top:1px solid var(--line)}
 .srcrow:hover h2{color:var(--gold)}
 .srcrow .arrow{color:var(--gold);font-size:20px}
-
 .contact{text-align:center}
 .contact .lead{margin:18px auto 32px}
 .mail{display:inline-block;font-size:clamp(17px,2.6vw,22px);font-weight:600;color:var(--gold)}
 .mail:hover{color:#e5b657}
 .links{display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:center;margin-top:30px;font-size:14px;color:var(--muted)}
 .links a:hover{color:var(--text)}
-
 footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);color:#6f6a60}
-.fwrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.flinks{display:flex;gap:18px;flex-wrap:wrap}
+.flinks a:hover{color:var(--text)}
 .reveal{opacity:0;transform:translateY(10px);transition:opacity .55s ease,transform .55s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -116,12 +82,11 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
 <body id="top">
 <header>
   <div class="wrap bar">
-    <a class="brand" href="/" aria-label="فهم"><span class="mark" aria-hidden="true">ف</span><span class="bt"><b data-ar="فهم" data-en="Fahm">فهم</b><i data-ar="خميس بلتاجي" data-en="Khamis Beltagy">خميس بلتاجي</i></span></a>
+    <a class="brand" href="/" aria-label="فهم"><span class="mark" aria-hidden="true">ف</span><span class="bt"><b data-ar="فهم" data-en="Fahm">فهم</b><i data-ar="كل حاجة ليها سبب" data-en="Everything has a reason">كل حاجة ليها سبب</i></span></a>
     <nav>
-      <a href="#work" data-ar="أعمال" data-en="Work">أعمال</a>
-      <a href="#about" data-ar="عني" data-en="About">عني</a>
+      <a href="#videos" data-ar="الفيديوهات" data-en="Videos">الفيديوهات</a>
       <a href="/sources/" data-ar="المصادر" data-en="Sources">المصادر</a>
-      <a class="opt" href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
       <button class="lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
     </nav>
   </div>
@@ -130,92 +95,34 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
 <main>
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow" data-ar="متاح للعمل · دمنهور، البحيرة" data-en="Open to work · Damanhur, Egypt">متاح للعمل · دمنهور، البحيرة</p>
-      <h1 data-ar="خميس بلتاجي" data-en="Khamis Beltagy">خميس بلتاجي</h1>
-      <p class="lead" data-ar="بصنع فيديوهات عربية كاملة بالذكاء الاصطناعي: السكريبت، التعليق الصوتي، الصور، والمونتاج. ثلاث قنوات على يوتيوب، وأكتر من ٣٠ فيديو منشور." data-en="I make Arabic videos end to end with AI: script, voice-over, visuals and edit. Three YouTube channels, 30+ published videos.">بصنع فيديوهات عربية كاملة بالذكاء الاصطناعي: السكريبت، التعليق الصوتي، الصور، والمونتاج. ثلاث قنوات على يوتيوب، وأكتر من ٣٠ فيديو منشور.</p>
+      <p class="eyebrow" data-ar="قناة فهم — يوتيوب" data-en="Fahm — YouTube channel">قناة فهم — يوتيوب</p>
+      <h1 data-ar="فهم" data-en="Fahm">فهم</h1>
+      <p class="lead" data-ar="شرح عربي مبسّط للتقنية والعلوم: قطع الكمبيوتر والموبايل، الشبكات، والإنترنت — كل حاجة ليها سبب، وبنوصله." data-en="Plain Arabic explainers on tech and science: computer and phone parts, networks, the internet. Everything has a reason, and we find it.">شرح عربي مبسّط للتقنية والعلوم: قطع الكمبيوتر والموبايل، الشبكات، والإنترنت — كل حاجة ليها سبب، وبنوصله.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="#work" data-ar="شوف الأعمال" data-en="See the work">شوف الأعمال</a>
-        <a class="btn btn-quiet" href="mailto:khamisbltagy@gmail.com" data-ar="khamisbltagy@gmail.com" data-en="khamisbltagy@gmail.com">khamisbltagy@gmail.com</a>
+        <a class="btn btn-primary" href="https://www.youtube.com/channel/UCvq7U3JWTP86ua4WpWJInIQ/videos" target="_blank" rel="noopener" data-ar="شوف الفيديوهات ↗" data-en="Watch the videos ↗">شوف الفيديوهات ↗</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/channel/UCvq7U3JWTP86ua4WpWJInIQ?sub_confirmation=1" target="_blank" rel="noopener" data-ar="اشترك في القناة" data-en="Subscribe">اشترك في القناة</a>
       </div>
       <div class="facts">
-        <span data-ar="٣ قنوات" data-en="3 channels">٣ قنوات</span>
-        <span data-ar="+٣٠ فيديو منشور" data-en="30+ videos published">+٣٠ فيديو منشور</span>
-        <span data-ar="+١٣ ألف مشاهدة" data-en="13k+ views">+١٣ ألف مشاهدة</span>
-        <span data-ar="سنة رابعة حاسبات ونظم المعلومات" data-en="4th-year CS student">سنة رابعة حاسبات ونظم المعلومات</span>
+        <span data-ar="٢٠ فيديو" data-en="20 videos">٢٠ فيديو</span>
+        <span data-ar="+١١ ألف مشاهدة" data-en="11k+ views">+١١ ألف مشاهدة</span>
+        <span data-ar="أول أسبوع نشر" data-en="first week live">أول أسبوع نشر</span>
       </div>
     </div>
   </section>
 
-  <section id="about">
-    <div class="wrap about">
-      <div>
-        <h2 data-ar="عني" data-en="About">عني</h2>
-        <p data-ar="طالب سنة رابعة في كلية الحاسبات ونظم المعلومات. بدأت القنوات في ديسمبر ٢٠٢٦، وكل فيديو فيها من أول الفكرة لحد النشر." data-en="Fourth-year computer and information sciences student. I started the channels in December 2026, and every video is mine from first idea to publish.">طالب سنة رابعة في كلية الحاسبات ونظم المعلومات. بدأت القنوات في ديسمبر ٢٠٢٦، وكل فيديو فيها من أول الفكرة لحد النشر.</p>
-        <p data-ar="بكتب السكريبت، بولّد الصوت، أبني المشاهد، وأخرج الفيديو. وبعد النشر بتابع الأرقام وأعدّل الخطة على أساسها." data-en="I write the script, generate the voice, build the visuals and cut the film. After publishing I read the numbers and adjust the plan.">بكتب السكريبت، بولّد الصوت، أبني المشاهد، وأخرج الفيديو. وبعد النشر بتابع الأرقام وأعدّل الخطة على أساسها.</p>
-      </div>
-      <img class="photo" src="/images/portrait.webp" alt="خميس بلتاجي" width="800" height="800" loading="lazy">
-    </div>
-  </section>
-
-  <section id="work">
+  <section id="videos">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-ar="أعمال" data-en="Work">أعمال</h2>
-        <p data-ar="ثلاث قنوات، كل واحدة اتبنت من الصفر: هوية، وقالب، وخط نشر. الأرقام من يوتيوب." data-en="Three channels built from zero: identity, template, publishing line. Numbers from YouTube.">ثلاث قنوات، كل واحدة اتبنت من الصفر: هوية، وقالب، وخط نشر. الأرقام من يوتيوب.</p>
+        <h2 data-ar="أحدث الفيديوهات" data-en="Latest videos">أحدث الفيديوهات</h2>
+        <p data-ar="أفلام طويلة وشورتس، كل واحد بيجاوب على سؤال واحد." data-en="Long films and shorts, each answering one question.">أفلام طويلة وشورتس، كل واحد بيجاوب على سؤال واحد.</p>
       </div>
-      <div class="cases">
-        <a class="case reveal" href="/work/fahm/">
-          <img src="/images/fahm1.webp" alt="فهم" width="960" height="540" loading="lazy">
-          <div>
-            <h3 data-ar="فهم — علم وتقنية" data-en="Fahm — science &amp; tech">فهم — علم وتقنية</h3>
-            <p class="tag" data-ar="٢٠ فيديو · ١١٬١٨١ مشاهدة" data-en="20 videos · 11,181 views">٢٠ فيديو · ١١٬١٨١ مشاهدة</p>
-            <p class="res" data-ar="قناة اتبنت في ٦ أيام: ٢٠ فيديو، وأول ١١ ألف مشاهدة." data-en="A channel built in six days: 20 videos and its first 11k views.">قناة اتبنت في ٦ أيام: ٢٠ فيديو، وأول ١١ ألف مشاهدة.</p>
-          </div>
-          <span class="arrow">↗</span>
-        </a>
-        <a class="case reveal" href="/work/hibr/">
-          <img src="/images/hibr1.webp" alt="حبر الليل" width="960" height="540" loading="lazy">
-          <div>
-            <h3 data-ar="حبر الليل — قصص رعب" data-en="Hibr El-Leil — horror stories">حبر الليل — قصص رعب</h3>
-            <p class="tag" data-ar="١٤ فيديو · ٢٬٣٥٨ مشاهدة" data-en="14 videos · 2,358 views">١٤ فيديو · ٢٬٣٥٨ مشاهدة</p>
-            <p class="res" data-ar="قصص أسبوعية بسرد صوتي ومشاهد مولّدة، من أول يوم." data-en="Weekly horror stories with narration and generated scenes, from day one.">قصص أسبوعية بسرد صوتي ومشاهد مولّدة، من أول يوم.</p>
-          </div>
-          <span class="arrow">↗</span>
-        </a>
-        <a class="case reveal" href="/work/gameeza/">
-          <img src="/images/gameeza1.webp" alt="جميزة وحنكش" width="960" height="540" loading="lazy">
-          <div>
-            <h3 data-ar="جميزة وحنكش — كرتون" data-en="Gameeza wa Hankash — cartoon">جميزة وحنكش — كرتون</h3>
-            <p class="tag" data-ar="٣ حلقات · ٤٨ مشاهدة" data-en="3 episodes · 48 views">٣ حلقات · ٤٨ مشاهدة</p>
-            <p class="res" data-ar="مسلسل كرتون مصري بشخصيات ثلاثية الأبعاد، من السكريبت للصوت للتحريك." data-en="An Egyptian cartoon series with 3D characters, from script to voice to animation.">مسلسل كرتون مصري بشخصيات ثلاثية الأبعاد، من السكريبت للصوت للتحريك.</p>
-          </div>
-          <span class="arrow">↗</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section id="process">
-    <div class="wrap">
-      <div class="sec-head"><h2 data-ar="طريقة الشغل" data-en="How it's made">طريقة الشغل</h2></div>
-      <ol class="steps">
-        <li class="reveal"><div><h3 data-ar="الفكرة والسكريبت" data-en="Idea and script">الفكرة والسكريبت</h3><p data-ar="أكتب القصة أو الشرح، وأقسّمه مشاهد قبل أي حاجة." data-en="I write the story or the explainer, then break it into scenes.">أكتب القصة أو الشرح، وأقسّمه مشاهد قبل أي حاجة.</p></div></li>
-        <li class="reveal"><div><h3 data-ar="الصوت" data-en="Voice">الصوت</h3><p data-ar="توليد التعليق وضبط الإيقاع على مقاس المشهد." data-en="Voice generated and paced to each scene.">توليد التعليق وضبط الإيقاع على مقاس المشهد.</p></div></li>
-        <li class="reveal"><div><h3 data-ar="الصور والمشاهد" data-en="Visuals">الصور والمشاهد</h3><p data-ar="مشاهد مولّدة بحركة جوه الكادر، مش زووم على صورة ثابتة." data-en="Generated shots with movement inside the frame, not a zoom on a still.">مشاهد مولّدة بحركة جوه الكادر، مش زووم على صورة ثابتة.</p></div></li>
-        <li class="reveal"><div><h3 data-ar="المونتاج والنشر" data-en="Edit and publish">المونتاج والنشر</h3><p data-ar="قص وتصدير، مع عنوان ووصف وصورة مصغّرة ومصادر." data-en="Cut and export, with title, description, thumbnail and sources.">قص وتصدير، مع عنوان ووصف وصورة مصغّرة ومصادر.</p></div></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="more">
-    <div class="wrap two">
-      <div class="reveal">
-        <h2 data-ar="البرمجة" data-en="Code">البرمجة</h2>
-        <p data-ar="قيد الإضافة — أول مشروع: تطبيق «مكتبتي» للمذاكرة. هيتحط هنا بصفحته الكاملة أول ما يخلص." data-en="Coming — first project: a study app. It gets its own page here when it ships.">قيد الإضافة — أول مشروع: تطبيق «مكتبتي» للمذاكرة. هيتحط هنا بصفحته الكاملة أول ما يخلص.</p>
-      </div>
-      <div class="reveal">
-        <h2 data-ar="التداول" data-en="Trading">التداول</h2>
-        <p data-ar="بتداول فوركس وأسهم وذهب. مشروع تحليل واختبار استراتيجية على بيانات تاريخية حقيقية قيد الإضافة — بالمصدر والفترة والنتيجة." data-en="I trade forex, stocks and gold. A backtest project on real historical data is coming — with source, period and result.">بتداول فوركس وأسهم وذهب. مشروع تحليل واختبار استراتيجية على بيانات تاريخية حقيقية قيد الإضافة — بالمصدر والفترة والنتيجة.</p>
+      <div class="videos">
+        <a class="video reveal" href="https://www.youtube.com/watch?v=44xSlQ-OLk0" target="_blank" rel="noopener"><img src="/images/fahm1.webp" alt="" width="960" height="540" loading="lazy"><h3 data-ar="الكمبيوتر مش بيفكر.. أمال بيغلبك إزاي؟" data-en="A computer doesn't think — so how does it beat you?">الكمبيوتر مش بيفكر.. أمال بيغلبك إزاي؟</h3><p class="k" data-ar="فيلم طويل" data-en="Long film">فيلم طويل</p></a>
+        <a class="video reveal" href="https://www.youtube.com/watch?v=cVtq-fjYDL0" target="_blank" rel="noopener"><img src="/images/fahm4.webp" alt="" width="960" height="540" loading="lazy"><h3 data-ar="كلود شغال جوه أنتيجرافيتي… تدفع لمين؟" data-en="Claude inside Antigravity — who do you pay?">كلود شغال جوه أنتيجرافيتي… تدفع لمين؟</h3><p class="k" data-ar="فيلم طويل" data-en="Long film">فيلم طويل</p></a>
+        <a class="video reveal" href="https://www.youtube.com/watch?v=8ry2jbve7II" target="_blank" rel="noopener"><img src="/images/fahm3.webp" alt="" width="960" height="540" loading="lazy"><h3 data-ar="المفروض الموقع ميحفظش الباسورد بتاعك" data-en="Your site shouldn't be storing your password">المفروض الموقع ميحفظش الباسورد بتاعك</h3><p class="k" data-ar="شورت" data-en="Short">شورت</p></a>
+        <a class="video reveal" href="https://www.youtube.com/watch?v=XpAXU6zLUEY" target="_blank" rel="noopener"><img src="/images/fahm4.webp" alt="" width="960" height="540" loading="lazy"><h3 data-ar="صورك على السحابة؟ الحقيقة إنها في مبنى على الأرض" data-en="Your photos are in the cloud? They're in a building on the ground">صورك على السحابة؟ الحقيقة إنها في مبنى على الأرض</h3><p class="k" data-ar="فيلم طويل" data-en="Long film">فيلم طويل</p></a>
+        <a class="video reveal" href="https://www.youtube.com/watch?v=lf1bPhMJ4zU" target="_blank" rel="noopener"><img src="/images/fahm2.webp" alt="" width="960" height="540" loading="lazy"><h3 data-ar="مكالمة واحدة تفضّي حسابك" data-en="One call empties your account">مكالمة واحدة تفضّي حسابك</h3><p class="k" data-ar="شورت" data-en="Short">شورت</p></a>
+        <a class="video reveal" href="https://www.youtube.com/watch?v=qLSJskPJqUg" target="_blank" rel="noopener"><img src="/images/fahm1.webp" alt="" width="960" height="540" loading="lazy"><h3 data-ar="ليه موبايلك بيحس بصباعك ومش بيحس بالقفاز؟" data-en="Why your phone feels your finger but not your glove">ليه موبايلك بيحس بصباعك ومش بيحس بالقفاز؟</h3><p class="k" data-ar="فيلم طويل" data-en="Long film">فيلم طويل</p></a>
       </div>
     </div>
   </section>
@@ -225,7 +132,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
       <a class="srcrow" href="/sources/">
         <div>
           <h2 data-ar="مكتبة المصادر" data-en="Source library">مكتبة المصادر</h2>
-          <p class="small" style="margin-top:10px" data-ar="لكل فيديو صفحة فيها مصادره: الاسم واللينك وتاريخ القراءة." data-en="Every video has a page with its sources: name, link and the date it was read.">لكل فيديو صفحة فيها مصادره: الاسم واللينك وتاريخ القراءة.</p>
+          <p class="small" style="margin-top:10px" data-ar="كل فيديو وليه صفحة فيها مصادره: الاسم واللينك وتاريخ القراءة." data-en="Every video has a page with its sources: name, link and the date it was read.">كل فيديو وليه صفحة فيها مصادره: الاسم واللينك وتاريخ القراءة.</p>
         </div>
         <span class="arrow">↗</span>
       </a>
@@ -235,33 +142,35 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:var(--fs-4);col
   <section id="contact" class="contact">
     <div class="wrap">
       <h2 data-ar="تواصل" data-en="Contact">تواصل</h2>
-      <p class="lead" data-ar="لو عندك شغل أو مشروع أو تعاون، ابعت إيميل." data-en="Work, a project, or a collaboration — send an email.">لو عندك شغل أو مشروع أو تعاون، ابعت إيميل.</p>
+      <p class="lead" data-ar="اقتراح موضوع، تصحيح، أو تعاون — ابعت إيميل." data-en="A topic idea, a correction, or a collaboration — send an email.">اقتراح موضوع، تصحيح، أو تعاون — ابعت إيميل.</p>
       <a class="mail" href="mailto:khamisbltagy@gmail.com">khamisbltagy@gmail.com</a>
       <div class="links">
-        <a href="https://www.youtube.com/channel/UCvq7U3JWTP86ua4WpWJInIQ" target="_blank" rel="noopener" data-ar="فهم" data-en="Fahm">فهم</a>
-        <a href="https://www.youtube.com/@hebrelleil" target="_blank" rel="noopener" data-ar="حبر الليل" data-en="Hibr El-Leil">حبر الليل</a>
-        <a href="https://www.youtube.com/@bahloush" target="_blank" rel="noopener" data-ar="جميزة وحنكش" data-en="Gameeza wa Hankash">جميزة وحنكش</a>
+        <a href="https://www.youtube.com/channel/UCvq7U3JWTP86ua4WpWJInIQ" target="_blank" rel="noopener" data-ar="القناة على يوتيوب" data-en="Channel on YouTube">القناة على يوتيوب</a>
+        <a href="/sources/" data-ar="المصادر" data-en="Sources">المصادر</a>
       </div>
-      <p class="small" style="margin-top:28px" data-ar="دمنهور، البحيرة — مصر" data-en="Damanhur, Beheira — Egypt">دمنهور، البحيرة — مصر</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap fwrap">
-    <span data-ar="© ٢٠٢٧ فهم — خميس بلتاجي" data-en="© 2027 Fahm — Khamis Beltagy">© ٢٠٢٧ فهم — خميس بلتاجي</span>
-    <span>Khamis Beltagy</span>
+    <span data-ar="© ٢٠٢٧ فهم" data-en="© 2027 Fahm">© ٢٠٢٧ فهم</span>
+    <div class="flinks">
+      <a href="/about/" data-ar="عن خميس" data-en="About Khamis">عن خميس</a>
+      <a href="https://www.youtube.com/@hebrelleil" target="_blank" rel="noopener" data-ar="حبر الليل" data-en="Hibr El-Leil">حبر الليل</a>
+      <a href="https://www.youtube.com/@bahloush" target="_blank" rel="noopener" data-ar="جميزة وحنكش" data-en="Gameeza wa Hankash">جميزة وحنكش</a>
+      <a href="/sources/" data-ar="المصادر" data-en="Sources">المصادر</a>
+    </div>
   </div>
 </footer>
 
 <script>
 (function(){
   var btn=document.getElementById('langBtn'), lang='ar';
-  var titles={ar:'فهم — خميس بلتاجي',en:'Fahm — Khamis Beltagy'};
+  var titles={ar:'فهم — شرح عربي للتقنية والعلوم',en:'Fahm — Arabic tech & science explainers'};
   btn.addEventListener('click',function(){
     lang=(lang==='ar')?'en':'ar';
-    var r=document.documentElement;
-    r.lang=lang; r.dir=(lang==='ar')?'rtl':'ltr';
+    var r=document.documentElement; r.lang=lang; r.dir=(lang==='ar')?'rtl':'ltr';
     document.title=titles[lang];
     var n=document.querySelectorAll('[data-ar]');
     for(var i=0;i<n.length;i++){var v=n[i].getAttribute('data-'+lang); if(v!==null) n[i].textContent=v;}
