@@ -40,7 +40,14 @@
   .origin b{color:#ded8ca;font-weight:600;margin-inline-end:8px}
   .origin a{color:var(--gold)}
   .origin .od{color:var(--muted);font-size:12.5px;margin-inline-start:8px}
-  .unsourced{margin-top:22px;padding:14px 16px;border:1px dashed rgba(217,169,74,.35);border-radius:12px;background:rgba(217,169,74,.03);font-size:13.5px;color:var(--muted)}
+  .unsourced{margin-top:14px;padding:14px 16px;border:1px dashed rgba(217,169,74,.35);border-radius:12px;background:rgba(217,169,74,.03);font-size:13.5px;color:var(--muted)}
+  .unsourced ul{margin:0;padding-inline-start:18px}
+  .unsourced li{margin-bottom:10px}
+  .unsourced strong{color:#ded8ca}
+  .prose{color:#ded8ca;font-size:15px;max-width:70ch}
+  .prose a{color:var(--gold);word-break:break-all}
+  .prose p{margin:0 0 12px}
+  td a{display:inline-block;margin-bottom:4px}
   .unsourced b{display:block;color:var(--gold);font-weight:600;margin-bottom:6px}
   .unsourced ul{margin:0;padding-inline-start:18px}
   .unsourced p{margin:0}
@@ -73,25 +80,27 @@
   <div class="wrap">
     <span class="eyebrow">{{ page.channel }}</span>
     <h1>{{ page.title }}</h1>
-    <div class="meta">تاريخ النشر: <span dir="ltr">{{ page.date | date: "%Y-%m-%d" }}</span>{% if page.duration %} · {{ page.duration }}{% endif %}</div>
-    <a class="btn" href="{{ page.youtube }}" target="_blank" rel="noopener">شوف الفيديو على يوتيوب ↗</a>
+    <div class="meta">{% if page.published %}نُشر: {{ page.published }}{% elsif page.date %}نُشر: <span dir="ltr">{{ page.date | date: "%Y-%m-%d" }}</span>{% endif %}{% if page.duration %} · {{ page.duration }}{% endif %}</div>
+    {% if page.basis %}<div class="meta">الادعاءات اتاخدت من: {{ page.basis }}</div>{% endif %}
+    {% if page.youtube %}<a class="btn" href="{{ page.youtube }}" target="_blank" rel="noopener">شوف الفيديو على يوتيوب ↗</a>{% endif %}
     {% if page.note %}<p class="note">{{ page.note }}</p>{% endif %}
 
     {% if page.origin %}
-    <div class="origin"><b>الفكرة جت من</b>{% if page.origin.url %}<a href="{{ page.origin.url }}" target="_blank" rel="noopener">{{ page.origin.name | default: page.origin.url }}</a>{% else %}{{ page.origin.name }}{% endif %}{% if page.origin.date %}<span class="od" dir="ltr">{{ page.origin.date | date: "%Y-%m-%d" }}</span>{% endif %}</div>
+    <h2>الموضوع جاي منين</h2>
+    <div class="prose">{{ page.origin | markdownify }}</div>
     {% endif %}
 
-    <h2>المصادر</h2>
+    <h2>الادعاءات ومصادرها</h2>
     {% if page.sources and page.sources.size > 0 %}
     <table>
-      <thead><tr><th>الادعاء</th><th>المصدر</th><th>اللينك</th><th>تاريخ القراءة</th></tr></thead>
+      <thead><tr><th>الادعاء زي ما هو في الفيديو</th><th>المصدر</th><th>اللينك</th><th>اتقرأ</th></tr></thead>
       <tbody>
       {% for s in page.sources %}
         <tr>
-          <td data-label="الادعاء">{{ s.claim | default: s.name }}</td>
-          <td data-label="المصدر">{{ s.source | default: s.name }}</td>
-          <td data-label="اللينك"><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.url }}</a></td>
-          <td data-label="تاريخ القراءة"><span dir="ltr">{{ s.read | date: "%Y-%m-%d" }}</span></td>
+          <td data-label="الادعاء">{{ s.claim }}</td>
+          <td data-label="المصدر">{{ s.source }}{% if s.name and s.name != s.source %}{{ s.name }}{% endif %}</td>
+          <td data-label="اللينك">{% if s.urls %}{% for u in s.urls %}<a href="{{ u }}" target="_blank" rel="noopener">{{ u }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}{% elsif s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.url }}</a>{% endif %}</td>
+          <td data-label="اتقرأ">{{ s.read }}</td>
         </tr>
       {% endfor %}
       </tbody>
@@ -100,15 +109,9 @@
     <p class="empty">المصادر بتتضاف مع نشر الفيديو.</p>
     {% endif %}
 
-    {% if page.sources or page.unsourced %}
-    <div class="unsourced">
-      <b>اللي لسه من غير مصدر</b>
-      {% if page.unsourced %}
-      <ul>{% for u in page.unsourced %}<li>{{ u }}</li>{% endfor %}</ul>
-      {% else %}
-      <p>مفيش — كل اللي فوق ليه مصدر مكتوب.</p>
-      {% endif %}
-    </div>
+    {% if page.unsourced %}
+    <h2>اللي مالقيش مصدر</h2>
+    <div class="unsourced">{{ page.unsourced | markdownify }}</div>
     {% endif %}
 
     {{ content }}
