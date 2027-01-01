@@ -7,8 +7,6 @@ stats:
     v: "٢٠"
   - k: "مشاهدة"
     v: "١١٬١٨١"
-  - k: "مشترك"
-    v: "٣١"
   - k: "أول نشر"
     v: "٢٥ ديسمبر ٢٠٢٦"
 youtube: "https://www.youtube.com/channel/UCvq7U3JWTP86ua4WpWJInIQ"

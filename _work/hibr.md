@@ -7,8 +7,6 @@ stats:
     v: "١٤"
   - k: "مشاهدة"
     v: "٢٬٣٥٨"
-  - k: "مشترك"
-    v: "٢٤"
   - k: "أول نشر"
     v: "٢٥ ديسمبر ٢٠٢٦"
 youtube: "https://www.youtube.com/@hebrelleil"

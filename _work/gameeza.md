@@ -7,8 +7,6 @@ stats:
     v: "٣"
   - k: "مشاهدة"
     v: "٤٨"
-  - k: "مشترك"
-    v: "٦"
   - k: "أول نشر"
     v: "٢٧ ديسمبر ٢٠٢٦"
 youtube: "https://www.youtube.com/@bahloush"
