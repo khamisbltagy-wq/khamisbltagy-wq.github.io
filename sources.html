@@ -55,6 +55,11 @@ permalink: /sources/
   .row .t{font-size:15px;font-weight:600}
   .row .c{display:block;font-size:12px;color:var(--gold);margin-top:3px}
   .row .d{font-size:12.5px;color:var(--muted);white-space:nowrap}
+
+.fid{display:inline-flex;align-items:center;gap:9px;color:#ded8ca}
+.fid:hover{color:#f3ede0}
+.fid img{width:26px;height:26px;border-radius:50%;object-fit:cover;background:var(--panel);border:1px solid var(--line)}
+.fid b{font-weight:600;font-size:13px}
 </style>
 </head>
 <body>
@@ -68,11 +73,11 @@ permalink: /sources/
 <main>
   <div class="wrap">
     <h1>مكتبة المصادر</h1>
-    <p class="meta">كل فيديو وليه صفحة فيها مصادره. الأحدث الأول.</p>
+    <p class="meta">كل فيديو وليه صفحة فيها مصادره: من فين جت الفكرة، وكل ادعاء ومصدره، واللي لسه من غير مصدر. الأحدث الأول.</p>
     {% assign items = site.sources | sort: 'date' | reverse %}
     {% for v in items %}
       <a class="row" href="{{ v.url | relative_url }}">
-        <span><span class="t">{{ v.title }}</span><span class="c">{{ v.channel }}</span></span>
+        <span><span class="t">{{ v.title }}</span><span class="c">{{ v.channel }}{% if v.sources %} · {{ v.sources.size }} مصدر{% endif %}{% if v.unsourced %} · فيه حاجات من غير مصدر{% endif %}</span></span>
         <span class="d" dir="ltr">{{ v.date | date: "%Y-%m-%d" }}</span>
       </a>
     {% else %}
@@ -82,8 +87,8 @@ permalink: /sources/
 </main>
 <footer>
   <div class="wrap fwrap">
-    <span>© ٢٠٢٧ فهم — خميس بلتاجي</span>
-    <span>Khamis Beltagy</span>
+    <a class="fid" href="/about/"><img src="/images/avatar.webp" alt="خميس بلتاجي" width="26" height="26" loading="lazy"><b>خميس بلتاجي</b></a>
+    <span>© ٢٠٢٧ فهم</span>
   </div>
 </footer>
 </body>
